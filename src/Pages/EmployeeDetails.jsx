@@ -1,15 +1,14 @@
 import React from 'react'
 import { data, useParams } from 'react-router-dom';
-import card from '../components/Card';
-const EmployeeDetails = () => {
-    const {chumma}=useParams();
-  return (
-    <div>
-      <h1 >{chumma}</h1>
-   
+import  { useState } from 'react';
+import Card from'../components/Card';
 
-    </div>
-  )
-}
+const EmployeeDetails = () => {
+  
+    const {chumma}=useParams();
+    console.log(useParams());
+  return (
+    <h1>{chumma}</h1>
+)}
 
 export default EmployeeDetails
